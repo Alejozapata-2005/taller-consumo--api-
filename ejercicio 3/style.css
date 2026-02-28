@@ -92,6 +92,27 @@ main {
     margin: 0 auto;
 }
 
+/* search bar styles */
+.search-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-block: 1rem;
+    flex-wrap: wrap;
+}
+
+.search-form input {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--clr-black);
+    border-radius: 100vmax;
+    flex: 1 1 200px;
+    font-size: 1rem;
+}
+
+.search-form button {
+    padding: 0.5rem 1rem;
+    border-radius: 100vmax;
+}
+
 .pokemon-todos {
     display: grid;
     grid-template-columns: 1fr;
@@ -190,6 +211,17 @@ main {
     display: flex;
     gap: 1rem;
     font-size: .85rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pokemon-abilities {
+    display: flex;
+    gap: 1rem;
+    font-size: .85rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 0.5rem;
 }
 
 .stat {
